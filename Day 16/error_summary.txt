@@ -1,0 +1,16 @@
+PAYMENT ERROR SUMMARY
+Total input records: 200
+Valid payments: 179
+Failed payments: 21
+
+FAILURES BY ERROR TYPE
+ReconciliationException : 1
+ValidationException : 1
+NumberFormatException (wrapped) : 8
+InvalidAmountException : 11
+
+TOTAL AMOUNT PER PAYMENT MODE
+UPI : Rs. 468800.0
+CARD : Rs. 471900.0
+NETBANKING : Rs. 466800.0
+CASH : Rs. 466900.0
